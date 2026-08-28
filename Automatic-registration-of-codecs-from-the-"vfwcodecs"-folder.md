@@ -10,3 +10,10 @@ There are some restrictions for registering codecs from the "vfwcodecs" folder:
 4. Additional DLLs must be placed in the VirtualDub2 folder (the same location as VirtualDub2.exe).
 
 This method isn't universal. Some VFW codecs may not work for unknown reasons.
+
+
+***
+If something goes wrong and other programs have problems with VFW codecs, simply launch VirtualDub2 and close it without doing anything else.
+
+If this doesn't help, clean the registry entries in the following path:
+`HKEY_CURRENT_USER\SOFTWARE\Microsoft\Windows NT\CurrentVersion\DRIVERS32`.
